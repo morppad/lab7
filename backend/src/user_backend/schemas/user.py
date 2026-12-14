@@ -6,7 +6,7 @@ from pydantic import BaseModel
 class CreateUser(BaseModel):
     name: str
     age: int
-    male: bool = True
+    male: bool = False
 
 
 class UserInfo(BaseModel):
